@@ -1,0 +1,25 @@
+/** Poster covers for the on-demand strip (processed from the owner image pool). */
+export const posters = [
+  '/images/posters/p01.webp',
+  '/images/posters/p02.webp',
+  '/images/posters/p03.webp',
+  '/images/posters/p04.webp',
+  '/images/posters/p05.webp',
+  '/images/posters/p06.webp',
+  '/images/posters/p07.webp',
+  '/images/posters/p08.webp',
+  '/images/posters/p09.webp',
+  '/images/posters/p10.webp',
+  '/images/posters/p11.webp',
+  '/images/posters/p12.webp',
+  '/images/posters/p13.webp',
+  '/images/posters/p14.webp',
+  '/images/posters/p15.webp',
+  '/images/posters/p16.webp',
+  '/images/posters/p17.webp',
+  '/images/posters/p18.webp',
+  '/images/posters/p19.webp',
+  '/images/posters/p20.webp',
+  '/images/posters/p21.webp',
+  '/images/posters/p22.webp'
+];
